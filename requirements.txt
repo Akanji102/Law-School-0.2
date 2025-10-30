@@ -1,0 +1,11 @@
+numpy
+pandas
+sentence-transformers
+chromadb
+scikit-learn
+pypdf
+PyPDF2
+langchain
+langchain-community
+langchain-groq
+PyMuPDF
